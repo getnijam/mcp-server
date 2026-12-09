@@ -21,7 +21,7 @@ if (!apiKey) {
   // stderr only, stdout belongs to the MCP protocol.
   console.error(
     '[nijam-mcp] NIJAM_API_KEY is not set. Create a read key (nij_rk_…) in your Nijam ' +
-      'dashboard (Organization settings → Secret keys → Read type) and pass it via the MCP server env.',
+      'dashboard (Secret keys, Read keys (MCP) tab) and pass it via the MCP server env.',
   );
   process.exit(1);
 }

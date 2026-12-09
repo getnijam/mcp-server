@@ -1,14 +1,17 @@
 {
   "name": "@nijam/mcp-server",
   "version": "0.1.0-alpha.1",
-  "description": "MCP server for Nijam, query your Playwright runs, failures, and flakiness from any MCP client.",
+  "description": "MCP server for Nijam: query your Playwright, Vitest and pytest runs, failures and flakiness from any MCP client.",
   "keywords": [
     "mcp",
     "model-context-protocol",
     "playwright",
+    "pytest",
+    "vitest",
     "testing",
     "flaky-tests",
-    "nijam"
+    "nijam",
+    "open-source"
   ],
   "homepage": "https://nijam.dev",
   "repository": {
